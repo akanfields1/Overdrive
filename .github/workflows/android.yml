@@ -1447,6 +1447,7 @@ jobs:
           cp "$ANDROID_HOME/build-tools/35.0.0/lib/apksigner.jar" output/
           cp "$ANDROID_HOME/build-tools/35.0.0/zipalign" output/
           cp "$ANDROID_HOME/build-tools/35.0.0/aapt" output/
+          cp "$(find "$ANDROID_HOME/build-tools/35.0.0" -name libc++.so -print -quit)" output/
       - uses: actions/upload-artifact@v4
         with:
           name: Overdrive-native-shell
